@@ -24,6 +24,8 @@ jobs:
           node-version: 22
       - run: npm install
       - run: npm run build
+      - run: npm --prefix tshirt-store install --no-audit --no-fund
+      - run: npm --prefix tshirt-store run build -- --outDir ../docs/.vitepress/dist/tshirt-store --emptyOutDir
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs/.vitepress/dist
