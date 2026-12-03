@@ -8,12 +8,14 @@ export default defineConfig({
   themeConfig: {
     siteTitle: 'AI Career Fieldnotes',
     nav: [
+      { text: 'Plan', link: '/plan' },
       { text: 'Research', link: '/research/' },
       { text: 'Career Paths', link: '/careers/' },
       { text: 'About', link: '/about' }
     ],
     sidebar: [
       { text: 'Start Here', items: [
+        { text: 'Plan', link: '/plan' },
         { text: 'Research overview', link: '/research/' },
         { text: 'Career role comparison', link: '/research/career-role-comparison' },
         { text: 'NY / NJ job market snapshot', link: '/research/job-market-snapshot' },
