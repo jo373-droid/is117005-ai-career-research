@@ -27,19 +27,20 @@ This plan develops the existing [AI Career Fieldnotes research portfolio](/) int
 | As a hiring manager, I want to find the résumé, real GitHub, LinkedIn, and project repositories without searching so I can check the candidate's work. | Every link is visible from the portfolio navigation or a contact section, uses the correct public URL, and opens successfully. |
 | As a phone user or keyboard user, I want to browse the stories and open code links without a mouse so I can use the portfolio on my device. | At a narrow phone width, no page content overflows horizontally; using Tab, Shift+Tab, Enter, and visible focus outlines reaches and opens each navigation item and project link. |
 
-### Link inventory to complete
+### Portfolio contents to plan
 
-The research portfolio and GitHub profile below are known project links. Add and verify the remaining URLs before submitting the portfolio as a finished personal showcase; do not publish private résumé or contact information.
+This assignment asks me to plan what the portfolio should contain; it does not require me to publish personal account details or attach private documents to this public planning page. In the finished portfolio, I would organize these materials so readers can understand the work and reach approved code:
 
-| Item | Link |
+| Portfolio item | Plan for presenting it |
 | --- | --- |
-| Existing portfolio repository | [is117005-ai-career-research](https://github.com/jo373-droid/is117005-ai-career-research) |
-| Existing portfolio site | [AI Career Fieldnotes](https://jo373-droid.github.io/is117005-ai-career-research/) |
-| Real GitHub profile | [jo373-droid](https://github.com/jo373-droid) |
-| LinkedIn profile | **Add your real public LinkedIn profile URL** |
-| Résumé | **Add a public or instructor-approved résumé link; remove personal details that should not be public** |
-| T-shirt project story and repository | **Add the story and repository URLs** |
-| Group project story and repository | **Add the story and repository URLs** |
+| T-shirt project story | A case study describing its goal, my contribution, process, tools, outcome, and what I learned. Include a link to the T-shirt project repository. |
+| Group project story | A case study identifying the group goal and my specific contribution, with a link to the group repository. Check that the repository is accessible to the intended reader. |
+| AI career research story | Present this existing research portfolio as another project and link to its [repository](https://github.com/jo373-droid/is117005-ai-career-research). |
+| Résumé | Plan a résumé section or approved link for a hiring reader. Review it for private contact or identifying details before deciding whether to publish it. |
+| GitHub profile | Plan a link to my real profile so a reader can browse my public code and repositories. |
+| LinkedIn profile | Plan a link to my real professional profile for readers who want to learn about my experience. |
+
+The phone-focused story check is: can a reader open the group project story on a phone, understand what I built, and follow its code link to the intended repository? Apply the same check to the T-shirt story. The exact links and whether the résumé is public are decisions for the final portfolio; this reflection does not need those personal details.
 
 ## React idea applied to this site
 
