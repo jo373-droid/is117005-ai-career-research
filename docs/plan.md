@@ -78,6 +78,8 @@ After recording the review, publish the revised plan at this same page and submi
 
 This section plans a small demonstration store for the plain white T-shirt project. The store is a prototype: checkout uses demo data only and does not accept payment.
 
+**Store prototype:** [View OFFTRAIL / GOODS](https://jo373-droid.github.io/is117005-ai-career-research/tshirt-store/) · [Browse its source code](https://github.com/jo373-droid/is117005-ai-career-research/tree/main/tshirt-store)
+
 ### Shopper, promise, and honest persuasion
 
 - **Shopper:** A college-age shopper in the New York / New Jersey area looking for a simple, affordable everyday white T-shirt. They want a reliable fit, know what the shirt is made of, and want the final price to be clear before choosing.
