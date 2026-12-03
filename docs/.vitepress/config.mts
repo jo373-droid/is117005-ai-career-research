@@ -9,6 +9,7 @@ export default defineConfig({
     siteTitle: 'AI Career Fieldnotes',
     nav: [
       { text: 'Plan', link: '/plan' },
+      { text: 'Shop', link: 'https://jo373-droid.github.io/is117005-ai-career-research/tshirt-store/' },
       { text: 'Research', link: '/research/' },
       { text: 'Career Paths', link: '/careers/' },
       { text: 'About', link: '/about' }
