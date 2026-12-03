@@ -6,6 +6,8 @@ A VitePress research portfolio exploring new job titles, job descriptions, and c
 
 **GitHub Pages:** https://jo373-droid.github.io/is117005-ai-career-research/
 
+**Direct link to the assignment Plan:** https://jo373-droid.github.io/is117005-ai-career-research/plan
+
 ## Topics
 
 - AI and machine-learning specialists
