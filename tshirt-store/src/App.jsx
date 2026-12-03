@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import React, { useEffect, useMemo, useState } from 'react'
 
 const PRODUCT_PRICE_CENTS = 2400
 const ORDER_STORAGE_KEY = 'offtrail-demo-order-v1'
