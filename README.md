@@ -6,6 +6,8 @@ A VitePress research portfolio exploring new job titles, job descriptions, and c
 
 **GitHub Pages:** https://jo373-droid.github.io/is117005-ai-career-research/
 
+**OFFTRAIL T-shirt store prototype:** https://jo373-droid.github.io/is117005-ai-career-research/tshirt-store/
+
 **Direct link to the plain white T-shirt store Plan:** https://jo373-droid.github.io/is117005-ai-career-research/plan#plain-white-t-shirt-store-plan
 
 ## Topics
@@ -20,16 +22,26 @@ A VitePress research portfolio exploring new job titles, job descriptions, and c
 
 ## Local development
 
+Run the documentation site:
+
 ```sh
 npm install
 npm run dev
 ```
 
-Build the site with `npm run build`.
+Run the OFFTRAIL store prototype:
+
+```sh
+cd tshirt-store
+npm install
+npm run dev
+```
+
+The store uses a demo-only checkout. It does not take payments or collect customer details. Product specifications and prices are sample data that must be verified before any real sale.
 
 ## Publishing
 
-The GitHub Actions workflow in `.github/workflows/deploy.yml` builds the VitePress site and deploys it to GitHub Pages on pushes to `main`. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
+The GitHub Actions workflow in `.github/workflows/deploy.yml` builds the VitePress site and the React storefront, then deploys both to GitHub Pages on pushes to `main`.
 
 ## Research standards
 
